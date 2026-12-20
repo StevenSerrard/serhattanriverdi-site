@@ -42,11 +42,8 @@ content:
     view:
       primary: title
       fields: [date, published]
-      sort: [date]
       search: [title, summary, body]
-      default:
-        sort: date
-        order: desc
+      default: { sort: date, order: desc }
     fields:
       - name: title
         label: Başlık
