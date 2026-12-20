@@ -42,9 +42,11 @@ content:
     view:
       primary: title
       fields: [date, published]
-      sort: date
-      order: desc
+      sort: [date]
       search: [title, summary, body]
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
         label: Başlık
